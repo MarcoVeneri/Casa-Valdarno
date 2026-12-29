@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "urls": {
     "https://www.idealista.it/immobile/37505993/": "unverified",
-    "https://www.casa.it/immobili/55233267/": "unverified",
-    "https://www.casa.it/immobili/55068286/": "unverified",
+    "https://www.casa.it/immobili/55233267/": "withdrawn",
+    "https://www.casa.it/immobili/55068286/": "detail",
     "https://www.idealista.it/immobile/37267208/": "unverified",
     "https://www.immobiliare.it/annunci/133412250/": "unverified",
     "https://www.idealista.it/immobile/37107099/": "unverified",
@@ -23,8 +23,7 @@
   },
   "lastConfirmed": {
     "https://www.idealista.it/immobile/37505993/": "2026-11-24",
-    "https://www.casa.it/immobili/55233267/": "2026-11-24",
-    "https://www.casa.it/immobili/55068286/": "2026-11-24",
+    "https://www.casa.it/immobili/55068286/": "2026-12-29",
     "https://www.idealista.it/immobile/37267208/": "2026-11-24",
     "https://www.immobiliare.it/annunci/133412250/": "2026-11-24",
     "https://www.idealista.it/immobile/37107099/": "2026-11-24",
